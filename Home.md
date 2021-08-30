@@ -1,3 +1,6 @@
+bETH and Beyond — Onboarding of Diverse bAssets on Terra Network
+https://fourbarbers.medium.com/beth-and-beyond-onboarding-of-diverse-bassets-on-terra-network-bc05ef734012
+
 Building Yield Curve for Decentralized Finance
 https://medium.com/secured-finance/building-yield-curve-for-decentralized-finance-cbd6b404a3fe
 
