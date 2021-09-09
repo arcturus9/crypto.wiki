@@ -1,0 +1,24 @@
+Economics
+
+https://twitter.com/LynAldenContact
+
+
+Crypto  
+https://invezz.com/news/2021/02/09/top-crypto-traders-on-twitter/
+
+매우좋음
+https://twitter.com/nebraskangooner 마켓 이슈
+https://twitter.com/rektcapital 차트 많음 
+https://twitter.com/KoroushAK 여러 이슈
+https://twitter.com/MacroCRG 
+
+
+https://twitter.com/100trillionUSD 
+
+좋음
+
+https://twitter.com/nansen_ai 추천 from KoroushAK
+
+
+트윗 너무 많이 올라옴
+https://twitter.com/TheCryptoDog
