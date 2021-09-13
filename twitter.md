@@ -5,6 +5,7 @@ https://twitter.com/LynAldenContact
 
 Crypto  
 https://invezz.com/news/2021/02/09/top-crypto-traders-on-twitter/  
+https://twitter.com/cryptoquant_com 크립토 퀀트  
 
 매우좋음  
 https://twitter.com/nebraskangooner 마켓 이슈  
