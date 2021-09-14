@@ -8,7 +8,7 @@ https://invezz.com/news/2021/02/09/top-crypto-traders-on-twitter/
 https://twitter.com/cryptoquant_com 크립토 퀀트  
 
 매우좋음  
-https://twitter.com/jerrybrito
+https://twitter.com/jerrybrito  주요 이슈 다룸 (@coincenter, the DC-based crypto think tank. Board member of @opencryptoorg and @bitcoinbrink.)  
 
 https://twitter.com/nebraskangooner 마켓 이슈  
 https://twitter.com/rektcapital 차트 많음   
