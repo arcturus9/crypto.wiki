@@ -8,6 +8,8 @@ https://invezz.com/news/2021/02/09/top-crypto-traders-on-twitter/
 https://twitter.com/cryptoquant_com 크립토 퀀트  
 
 매우좋음  
+https://twitter.com/jerrybrito
+
 https://twitter.com/nebraskangooner 마켓 이슈  
 https://twitter.com/rektcapital 차트 많음   
 https://twitter.com/KoroushAK 여러 이슈  
