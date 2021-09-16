@@ -7,3 +7,5 @@ https://medium.com/burnt-finance/burnt-finance-spark-private-early-access-nft-pr
 
 
 https://medium.com/cryptoneedle/%EC%8B%9C%EC%B4%9D-220%EC%9C%84%EB%A1%9C-%EC%8B%9C%EC%9E%91%ED%95%9C-dydx-%EA%B0%80%EA%B2%A9-2%EB%B0%B0-%EC%98%88%EC%83%81%ED%95%98%EB%8A%94-4%EA%B0%80%EC%A7%80-%EC%9D%B4%EC%9C%A0-2d784bc2d61
+
+https://medium.com/1kxnetwork/blockchain-bridges-5db6afac44f8  
