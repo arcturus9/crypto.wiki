@@ -18,6 +18,8 @@ https://twitter.com/MacroCRG
 
 https://twitter.com/100trillionUSD   
 
+https://twitter.com/TechDev_52?s=09
+
 좋음
 
 https://twitter.com/nansen_ai 추천 from KoroushAK  
