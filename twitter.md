@@ -20,6 +20,8 @@ https://twitter.com/100trillionUSD
 
 https://twitter.com/TechDev_52?s=09
 
+https://twitter.com/AltcoinLtd?t=BWrARtH2jOHeBuxIArSzXA&s=09
+
 좋음
 https://mobile.twitter.com/CryptoMichNL?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor
 
