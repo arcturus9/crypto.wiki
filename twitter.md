@@ -22,6 +22,8 @@ https://twitter.com/TechDev_52?s=09
 
 좋음
 
+https://twitter.com/TheCryptoLark?t=lC_6HqQB2Nt6tcoQwS_RqQ&s=09
+
 https://twitter.com/nansen_ai 추천 from KoroushAK  
 
 
