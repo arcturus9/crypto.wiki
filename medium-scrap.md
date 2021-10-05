@@ -14,3 +14,5 @@ https://medium.com/cotinetwork/why-being-the-issuer-of-djed-cardanos-official-st
 
 https://thecryptodrip.com/the-stablecoin-candidate/
 
+https://longhashsg.medium.com/decentralized-asset-management-shut-up-and-take-my-money-j-k-b4f74a1e8b91  
+
