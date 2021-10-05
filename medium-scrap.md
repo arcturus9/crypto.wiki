@@ -16,3 +16,6 @@ https://thecryptodrip.com/the-stablecoin-candidate/
 
 https://longhashsg.medium.com/decentralized-asset-management-shut-up-and-take-my-money-j-k-b4f74a1e8b91  
 
+최석원 medium (dydx 가격 예상)
+https://medium.com/@iven.choe  
+
