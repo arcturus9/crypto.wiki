@@ -34,6 +34,8 @@ https://twitter.com/TheCryptoLark?t=lC_6HqQB2Nt6tcoQwS_RqQ&s=09
 
 https://twitter.com/nansen_ai 추천 from KoroushAK  
 
+시장 지표. 
+https://twitter.com/eight_global?t=7zB11HC-uN8cOdF7F5P70w&s=09
 
 트윗 너무 많이 올라옴
 https://twitter.com/TheCryptoDog
