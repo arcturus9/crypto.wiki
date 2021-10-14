@@ -1,5 +1,5 @@
 
-DeFi 2.0  
+DeFi 2.0 (10/14)    
 https://medium.datadriveninvestor.com/defi-2-0-a-new-hype-in-crypto-you-should-know-about-6e7b414a38db  
 
 https://uxdprotocol.medium.com/uxd-protocol-announces-3-million-seed-round-led-by-multicoin-capital-f5037c001a87
