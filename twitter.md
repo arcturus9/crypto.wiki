@@ -12,7 +12,6 @@ https://twitter.com/LilMoonLambo?s=20
 
 https://twitter.com/jerrybrito  주요 이슈 다룸 (@coincenter, the DC-based crypto think tank. Board member of @opencryptoorg and @bitcoinbrink.)  
 
-https://twitter.com/nebraskangooner 마켓 이슈  
 https://twitter.com/rektcapital 차트 많음   
 https://twitter.com/KoroushAK 여러 이슈  
 https://twitter.com/MacroCRG   
@@ -39,5 +38,9 @@ https://twitter.com/nansen_ai 추천 from KoroushAK
 시장 지표. 
 https://twitter.com/eight_global?t=7zB11HC-uN8cOdF7F5P70w&s=09
 
+
+< etc >  
 트윗 너무 많이 올라옴
 https://twitter.com/TheCryptoDog
+
+https://twitter.com/nebraskangooner 마켓 이슈 (??)  
