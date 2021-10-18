@@ -25,6 +25,8 @@ https://twitter.com/AltcoinLtd?t=BWrARtH2jOHeBuxIArSzXA&s=09
 
 https://twitter.com/WuBlockchain  
 
+https://twitter.com/TraderKoz  
+
 좋음
 
 https://twitter.com/DTAPCAP?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1447576731108483075%7Ctwgr%5E%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Fblockworks.co%2Fbill-miller-is-willing-to-go-over-the-waterfall-with-bitcoin%2F
