@@ -10,6 +10,7 @@ https://twitter.com/cryptoquant_com 크립토 퀀트
 
 
 매우좋음  
+https://twitter.com/millercwl/status/1453712314939674629?s=20. 
 https://twitter.com/APompliano?s=20  
 https://twitter.com/JasonYanowitz?s=20. 
 https://mobile.twitter.com/CryptikCapital/status/1450554620644896770
