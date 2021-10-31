@@ -35,6 +35,7 @@ https://twitter.com/WuBlockchain
 https://twitter.com/TraderKoz  
 
 좋음
+https://twitter.com/ki_young_ju  
 
 https://twitter.com/DTAPCAP?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1447576731108483075%7Ctwgr%5E%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Fblockworks.co%2Fbill-miller-is-willing-to-go-over-the-waterfall-with-bitcoin%2F
 
@@ -53,3 +54,20 @@ https://twitter.com/eight_global?t=7zB11HC-uN8cOdF7F5P70w&s=09
 https://twitter.com/TheCryptoDog
 
 https://twitter.com/nebraskangooner 마켓 이슈 (??)  
+
+
+< hashed >  
+
+
+https://twitter.com/seojoonkim
+
+https://twitter.com/ethankim77
+
+https://twitter.com/stablekwon  
+
+https://twitter.com/baekkyoumkim
+
+https://twitter.com/Hashed_HongPro
+
+https://twitter.com/iamjosephyoung
+
