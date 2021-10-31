@@ -10,11 +10,12 @@ https://twitter.com/cryptoquant_com 크립토 퀀트
 
 
 매우좋음  
-https://twitter.com/millercwl/status/1453712314939674629?s=20. 
-https://twitter.com/APompliano?s=20  
-https://twitter.com/JasonYanowitz?s=20. 
-https://mobile.twitter.com/CryptikCapital/status/1450554620644896770
-https://twitter.com/LilMoonLambo?s=20
+https://twitter.com/santiagoroel  
+https://twitter.com/millercwl   
+https://twitter.com/APompliano  
+https://twitter.com/JasonYanowitz  
+https://mobile.twitter.com/CryptikCapital  
+https://twitter.com/LilMoonLambo   
 
 https://twitter.com/jerrybrito  주요 이슈 다룸 (@coincenter, the DC-based crypto think tank. Board member of @opencryptoorg and @bitcoinbrink.)  
 
