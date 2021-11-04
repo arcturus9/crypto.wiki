@@ -10,6 +10,8 @@ https://twitter.com/cryptoquant_com 크립토 퀀트
 
 
 매우좋음  
+https://twitter.com/JasonPLowery
+
 https://twitter.com/santiagoroel  
 https://twitter.com/millercwl   
 https://twitter.com/APompliano  
