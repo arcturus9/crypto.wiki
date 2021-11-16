@@ -8,7 +8,7 @@ https://invezz.com/news/2021/02/09/top-crypto-traders-on-twitter/
 https://twitter.com/cryptoquant_com 크립토 퀀트  
 
 
-
+https://twitter.com/wolf_of_defi  
 https://twitter.com/Blockworks_   
 
 매우좋음  
