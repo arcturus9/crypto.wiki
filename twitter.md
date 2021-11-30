@@ -3,6 +3,11 @@ Economics
 https://twitter.com/LynAldenContact  
 https://twitter.com/charliebilello  
 
+Terra  
+https://twitter.com/CryptoHarry_
+https://twitter.com/stablekwon  
+
+
 Crypto  
 https://invezz.com/news/2021/02/09/top-crypto-traders-on-twitter/  
 https://twitter.com/cryptoquant_com 크립토 퀀트  
