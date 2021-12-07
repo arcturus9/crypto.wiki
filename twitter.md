@@ -18,6 +18,8 @@ https://twitter.com/Blockworks_
 
 매우좋음  
 https://twitter.com/JasonPLowery
+https://twitter.com/zhusu  
+https://twitter.com/twobitidiot  
 
 https://twitter.com/santiagoroel  
 https://twitter.com/millercwl   
