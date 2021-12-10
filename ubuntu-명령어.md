@@ -5,4 +5,4 @@ byobu에서 나오는 법 : 컨트롤 - a 한다음   d키만
 
 
 
-git clone ubuntu@lft.hashedtrading.com:~/git/sample_repo
+git clone ubuntu@xxx.xxxxxxx.com:~/git/sample_repo
