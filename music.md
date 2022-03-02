@@ -1,5 +1,5 @@
-Work & Study Lofi Jazz - Relaxing Smooth Background Jazz Music for Work, Study, Focus, Coding  
-https://www.youtube.com/watch?v=CfPxlb8-ZQ0  
+[지브리 스튜디오] 공부할때, 일할때 듣기좋은 음악 모음 12시간(검은화면) (12hours)(피아노)(Relaxing Piano Studio Ghibli Collection)  
+https://www.youtube.com/watch?v=wnudr9qjrbA  
 
 Relaxing Jazz Music - Background Chill Out Music - Music For Relax,Study,Work  
 https://www.youtube.com/watch?v=neV3EPgvZ3g  
